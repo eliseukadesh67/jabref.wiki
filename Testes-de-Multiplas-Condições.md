@@ -1,5 +1,7 @@
 # Tabela de Multiplas Condições
 
+## Metodo StudyDatabase.equals()
+
 | Casos teste | Condição                                              | Situação para true                                    | Situação para false                                   |
 |-------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|
 | 2           | comparedObject == null                                | comparedObject == null                                | comparedObject != null                                |
